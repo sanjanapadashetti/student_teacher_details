@@ -9,3 +9,13 @@ print("Name:", name)
 print("Age:", age)
 print("USN:", usn)
 print("Address:", addr)
+
+# teacher details
+name = input("Enter teacher's name: ")
+name = input("Enter teacher's subject: ")
+name = input("Enter teacher's course code: ")
+
+print("\nteacher Details:")
+print("Name:", name)
+print("Subject:", subject)
+print("Course code:", course code)
